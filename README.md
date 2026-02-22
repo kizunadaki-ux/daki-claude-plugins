@@ -5,8 +5,8 @@ Personal Claude Code plugins.
 ## Install (any machine, one-time)
 
 ```
-/plugin marketplace add daki/daki-claude-plugins
-/plugin install spec-first@daki-daki-claude-plugins
+/plugin marketplace add https://github.com/kizunadaki-ux/daki-claude-plugins
+/plugin install spec-first@kizunadaki-ux-daki-claude-plugins
 ```
 
 ## Plugins
