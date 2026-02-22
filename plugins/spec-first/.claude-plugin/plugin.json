@@ -1,0 +1,7 @@
+{
+  "name": "spec-first",
+  "description": "Spec-first development methodology: always read the spec, plan before coding, get approval before touching files.",
+  "author": {
+    "name": "daki"
+  }
+}

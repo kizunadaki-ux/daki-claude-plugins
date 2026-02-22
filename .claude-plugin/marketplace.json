@@ -1,0 +1,13 @@
+{
+  "name": "daki-claude-plugins",
+  "owner": {
+    "name": "daki"
+  },
+  "plugins": [
+    {
+      "name": "spec-first",
+      "source": "./plugins/spec-first",
+      "description": "Spec-first development methodology: read spec → plan → approve → implement"
+    }
+  ]
+}
